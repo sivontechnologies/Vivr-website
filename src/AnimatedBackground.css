@@ -1,0 +1,16 @@
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 1;
+}
+
+/* Slightly dim in light mode so waves stay subtle */
+[data-theme="light"] .animated-bg {
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+}

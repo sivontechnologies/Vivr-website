@@ -1,0 +1,71 @@
+/* Full-page canvas overlay — no pointer events so it never blocks clicks */
+.cursor-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* Custom cursor dot */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FF968A, #C679E3);
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.3s;
+  will-change: transform;
+  box-shadow: 0 0 10px rgba(198,121,227,0.7), 0 0 20px rgba(255,150,138,0.4);
+}
+
+.cursor-dot--visible {
+  opacity: 1;
+}
+
+/* Soft outer halo */
+.cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(198,121,227,0.35);
+  pointer-events: none;
+  z-index: 9997;
+  opacity: 0;
+  transition: opacity 0.3s;
+  will-change: transform;
+  background: radial-gradient(circle, rgba(198,121,227,0.06) 0%, transparent 70%);
+}
+
+.cursor-trail--visible {
+  opacity: 1;
+}
+
+/* Hide default cursor globally when custom cursor is active */
+@media (hover: hover) {
+  * {
+    cursor: none !important;
+  }
+}
+
+/* On touch/mobile devices, never apply */
+@media (hover: none) {
+  .cursor-canvas,
+  .cursor-dot,
+  .cursor-trail {
+    display: none !important;
+  }
+  * {
+    cursor: auto !important;
+  }
+}

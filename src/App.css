@@ -1,0 +1,19 @@
+/* App-level layout */
+.app {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+/* Video dates section anchor */
+#video-dates {
+  scroll-margin-top: 80px;
+}
+
+#safety {
+  scroll-margin-top: 80px;
+}
+
+#vision {
+  scroll-margin-top: 80px;
+}
