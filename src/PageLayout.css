@@ -31,11 +31,9 @@
 }
 
 .page-nav__logo-img {
-  width: 44px;
-  height: 44px;
+  width: auto;
+  height: 50px;
   object-fit: contain;
-  border-radius: 10px;
-  filter: drop-shadow(0 0 10px rgba(198,121,227,0.3));
 }
 
 .page-nav__logo-text {
@@ -172,10 +170,9 @@
 }
 
 .page-footer__logo-img {
-  width: 32px;
-  height: 32px;
+  width: auto;
+  height: 40px;
   object-fit: contain;
-  border-radius: 8px;
 }
 
 .page-footer__links {

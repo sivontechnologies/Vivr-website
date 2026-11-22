@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import vivrLogo from './assets/VivrLogo.png'
+import vivrLogo from './assets/Logo.png'
 import './PageLayout.css'
 
 export default function PageLayout({ children, title, subtitle, eyebrow, accentColor }) {
@@ -13,7 +13,6 @@ export default function PageLayout({ children, title, subtitle, eyebrow, accentC
         <div className="container page-nav__inner">
           <Link to="/" className="page-nav__logo">
             <img src={vivrLogo} alt="Vivr" className="page-nav__logo-img" />
-            <span className="gradient-text page-nav__logo-text">vivr</span>
           </Link>
           <Link to="/" className="page-nav__back">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
@@ -62,7 +61,6 @@ export default function PageLayout({ children, title, subtitle, eyebrow, accentC
         <div className="container page-footer__inner">
           <Link to="/" className="page-footer__logo">
             <img src={vivrLogo} alt="Vivr" className="page-footer__logo-img" />
-            <span className="gradient-text">vivr</span>
           </Link>
           <div className="page-footer__links">
             <Link to="/privacy" className="page-footer__link">Privacy</Link>

@@ -32,10 +32,9 @@
 }
 
 .footer__logo-img {
-  width: 56px;
-  height: 56px;
+  width: auto;
+  height: 72px;
   object-fit: contain;
-  border-radius: 12px;
   filter: drop-shadow(0 0 16px rgba(198,121,227,0.4));
 }
 

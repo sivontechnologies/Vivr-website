@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import vivrLogo from './assets/VivrLogo.png'
+import vivrLogo from './assets/Logo.png'
 import './Footer.css'
 
 const socialLinks = [
@@ -50,7 +50,6 @@ export default function Footer() {
           >
             <div className="footer__logo">
               <img src={vivrLogo} alt="Vivr" className="footer__logo-img" />
-              <span className="footer__logo-text gradient-text">vivr</span>
             </div>
             <p className="footer__tagline">
               Beyond the swipe.<br />Live the vibe.

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { useTheme } from './useTheme'
-import vivrLogo from './assets/VivrLogo.png'
+import vivrLogo from './assets/Logo.png'
 import './Navbar.css'
 
 const navLinks = [
@@ -95,7 +95,6 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" className="navbar__logo" aria-label="Vivr Home">
           <img src={vivrLogo} alt="Vivr" className="navbar__logo-img" />
-          <span className="navbar__logo-text gradient-text">vivr</span>
         </Link>
 
         {/* Desktop Nav Links */}
