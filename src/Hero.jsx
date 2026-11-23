@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from 'framer-motion'
 import confetti from 'canvas-confetti'
+import girlImg from './assets/girl.jpg'
 import './Hero.css'
 
 /* ── Animated Aurora Background ── */
@@ -92,10 +93,11 @@ function PhoneMockup() {
 
           {/* Match profile card */}
           <div className="phone-match-card">
+            <img src={girlImg} alt="Ananya" className="phone-match-photo" />
             <div className="phone-profile-gradient" />
             <div className="phone-profile-info">
-              <div className="phone-profile-name">Priya, 24 ✓</div>
-              <div className="phone-profile-loc">📍 Mumbai · 2km away</div>
+              <div className="phone-profile-name">Ananya, 21 ✓</div>
+              <div className="phone-profile-loc">📍 Delhi · 2km away</div>
             </div>
             <div className="phone-verification-stamp">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
@@ -128,7 +130,7 @@ function PhoneMockup() {
               </div>
               <div className="phone-avatar phone-avatar--match">
                 <div className="phone-avatar-gradient phone-avatar-gradient--2" />
-                <span>Priya</span>
+                <span>Ananya</span>
               </div>
             </div>
 

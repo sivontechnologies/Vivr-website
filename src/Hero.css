@@ -385,16 +385,30 @@
   border: 1px solid rgba(255,255,255,0.08);
 }
 
+/* Girl photo — fills card as cover */
+.phone-match-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 0;
+}
+
+
 .phone-profile-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(255,150,138,0.3) 0%, rgba(198,121,227,0.3) 100%);
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+  z-index: 1;
 }
 
 .phone-profile-info {
   position: absolute;
   bottom: 12px;
   left: 14px;
+  z-index: 2;
 }
 
 .phone-profile-name {
@@ -424,6 +438,7 @@
   padding: 4px 8px;
   border-radius: 20px;
   border: 1px solid rgba(74,222,128,0.3);
+  z-index: 2;
 }
 
 /* Video UI */
