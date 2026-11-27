@@ -4,8 +4,8 @@ import confetti from 'canvas-confetti'
 import PageLayout from './PageLayout'
 
 const faqs = [
-  { q: 'When will Vivr launch?', a: 'We\'re targeting Q1 2027 for our beta launch across 12 major Indian cities. Waitlist members will get exclusive first access!' },
-  { q: 'Is Vivr free to use?', a: 'Vivr will offer a generous free tier with core features. Premium plans unlock unlimited Video Dates, advanced filters, and priority matching.' },
+  { q: 'When will Vivr launch?', a: 'Vivr is currently live in pre-launch across India with our web portal at vivr.in and Android build in final testing.' },
+  { q: 'How much does Vivr Verified Membership cost?', a: 'Creating an account is free. Full Vivr Verified Membership (including live selfie verification badge, Blind Vibe Rooms, HD Video Dates, and 3 intentional chat slots) is ₹499/month.' },
   { q: 'How does selfie verification work?', a: 'You take a quick live selfie in the app. Our AI compares it to your profile photos in real time and confirms you\'re the same person — usually under 10 seconds.' },
   { q: 'Which cities will Vivr launch in first?', a: 'Mumbai, Delhi, Bangalore, Hyderabad, Chennai, Pune, Kolkata, Jaipur, Ahmedabad, Surat, Lucknow, and Chandigarh.' },
 ]

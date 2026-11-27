@@ -28,9 +28,10 @@ const socialLinks = [
 
 const footerLinks = [
   { label: 'Privacy Policy', to: '/privacy' },
-  { label: 'Terms of Service', to: '/terms' },
+  { label: 'Terms & Conditions', to: '/terms' },
+  { label: 'Refund & Cancellation Policy', to: '/refund-policy' },
   { label: 'Safety Guidelines', to: '/safety' },
-  { label: 'Contact', to: '/contact' },
+  { label: 'Contact Us', to: '/contact' },
 ]
 
 export default function Footer() {

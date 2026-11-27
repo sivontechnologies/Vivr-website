@@ -8,6 +8,7 @@ import './Navbar.css'
 const navLinks = [
   { label: 'Safety', href: '#safety' },
   { label: 'Video Dates', href: '#video-dates' },
+  { label: 'Pricing', href: '#pricing' },
   { label: 'Vision', href: '#vision' },
 ]
 

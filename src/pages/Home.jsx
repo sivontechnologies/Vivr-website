@@ -6,6 +6,7 @@ import StatsSection from '../StatsSection'
 import VideoDates from '../VideoDates'
 import BentoFeatures from '../BentoFeatures'
 import HowItWorks from '../HowItWorks'
+import PricingSection from '../PricingSection'
 import Testimonials from '../Testimonials'
 import AppBanner from '../AppBanner'
 import Footer from '../Footer'
@@ -35,6 +36,7 @@ export default function Home() {
         <VideoDates />
         <BentoFeatures />
         <HowItWorks />
+        <PricingSection />
         <Testimonials />
         <AppBanner />
       </main>
