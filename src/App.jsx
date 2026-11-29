@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import CursorEffect from './CursorEffect'
 import AnimatedBackground from './AnimatedBackground'
 import Home from './pages/Home'
+import Pricing from './pages/Pricing'
 import PrivacyPolicy from './PrivacyPolicy'
 import TermsOfService from './TermsOfService'
 import SafetyGuidelines from './SafetyGuidelines'
@@ -18,6 +19,7 @@ export default function App() {
       <CursorEffect />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/pricing" element={<Pricing />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<TermsOfService />} />
         <Route path="/safety" element={<SafetyGuidelines />} />

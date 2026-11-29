@@ -8,7 +8,7 @@ import './Navbar.css'
 const navLinks = [
   { label: 'Safety', href: '#safety' },
   { label: 'Video Dates', href: '#video-dates' },
-  { label: 'Pricing', href: '#pricing' },
+  { label: 'Pricing', to: '/pricing' },
   { label: 'Vision', href: '#vision' },
 ]
 
@@ -102,13 +102,19 @@ export default function Navbar() {
         <ul className="navbar__links">
           {navLinks.map((link) => (
             <li key={link.label}>
-              <a
-                href={link.href}
-                className="navbar__link"
-                onClick={(e) => handleAnchorClick(e, link.href)}
-              >
-                {link.label}
-              </a>
+              {link.to ? (
+                <Link to={link.to} className="navbar__link">
+                  {link.label}
+                </Link>
+              ) : (
+                <a
+                  href={link.href}
+                  className="navbar__link"
+                  onClick={(e) => handleAnchorClick(e, link.href)}
+                >
+                  {link.label}
+                </a>
+              )}
             </li>
           ))}
         </ul>
@@ -174,19 +180,30 @@ export default function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
           >
-            {navLinks.map((link, i) => (
-              <motion.a
-                key={link.label}
-                href={link.href}
-                className="navbar__mobile-link"
-                onClick={(e) => handleAnchorClick(e, link.href)}
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: i * 0.08 }}
-              >
-                {link.label}
-              </motion.a>
-            ))}
+            {navLinks.map((link, i) =>
+              link.to ? (
+                <Link
+                  key={link.label}
+                  to={link.to}
+                  className="navbar__mobile-link"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              ) : (
+                <motion.a
+                  key={link.label}
+                  href={link.href}
+                  className="navbar__mobile-link"
+                  onClick={(e) => handleAnchorClick(e, link.href)}
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: i * 0.08 }}
+                >
+                  {link.label}
+                </motion.a>
+              )
+            )}
 
             <div className="navbar__mobile-divider" />
 
