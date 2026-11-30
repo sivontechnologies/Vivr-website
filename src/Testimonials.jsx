@@ -57,7 +57,7 @@ const testimonials = [
     highlight: 'peace of mind is priceless',
     stars: 5,
     verified: true,
-    tag: 'Waitlist'
+    tag: 'Verified Member'
   },
   {
     id: 5,
@@ -121,7 +121,7 @@ export default function Testimonials() {
             People are Already <span className="gradient-text">Loving Vivr.</span>
           </h2>
           <p className="testi__subheading">
-            From beta testers to waitlist members — here's what people say about the future of dating.
+            Real stories from verified members across India — here's what people say about Vivr.
           </p>
         </motion.div>
 

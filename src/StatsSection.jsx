@@ -19,8 +19,8 @@ const stats = [
   {
     value: '2,400',
     suffix: '+',
-    label: 'On the Waitlist',
-    sub: 'People already waiting to vibe',
+    label: 'Verified Profiles',
+    sub: 'Real people vibing daily',
     icon: '🚀',
     color: '#FF968A'
   },

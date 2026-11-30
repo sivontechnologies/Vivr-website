@@ -113,15 +113,13 @@ export default function Footer() {
               ))}
             </div>
 
-            <motion.a
-              href="#hero-cta"
+            <Link
+              to="/pricing"
               className="footer__waitlist-btn"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-              id="footer-waitlist-btn"
+              id="footer-pricing-btn"
             >
-              Join the Waitlist ✦
-            </motion.a>
+              Explore Plans ✦
+            </Link>
           </motion.div>
         </div>
 

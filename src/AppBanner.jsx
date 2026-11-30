@@ -66,10 +66,10 @@ export default function AppBanner() {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
         >
-          Vivr is coming to iOS and Android. Be first in line — reserve your spot and experience dating that's actually worth your time.
+          Experience Vivr on Android & iOS. Selfie-verified profiles, blind voice rooms, and intentional HD video dates built for real connections.
         </motion.p>
 
-        {/* CTA Input */}
+        {/* CTA Links */}
         <motion.div
           className="appbanner__cta-wrap"
           initial={{ opacity: 0, y: 20 }}
@@ -77,52 +77,33 @@ export default function AppBanner() {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.26, ease: [0.22, 1, 0.36, 1] }}
         >
-          <AnimatePresence mode="wait">
-            {!done ? (
-              <motion.form
-                key="form"
-                className="appbanner__form"
-                onSubmit={handleSubmit}
-                exit={{ opacity: 0, scale: 0.95 }}
-              >
-                <input
-                  type="text"
-                  placeholder="Enter your email or phone number"
-                  className="appbanner__input"
-                  value={email}
-                  onChange={e => setEmail(e.target.value)}
-                  id="appbanner-input"
-                  aria-label="Email or phone for Vivr waitlist"
-                />
-                <motion.button
-                  type="submit"
-                  className="appbanner__btn"
-                  whileHover={{ scale: 1.03 }}
-                  whileTap={{ scale: 0.97 }}
-                  id="appbanner-submit"
-                >
-                  <span>Notify Me at Launch</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </motion.button>
-              </motion.form>
-            ) : (
-              <motion.div
-                key="success"
-                className="appbanner__success"
-                initial={{ opacity: 0, scale: 0.9, y: 10 }}
-                animate={{ opacity: 1, scale: 1, y: 0 }}
-                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              >
-                <div className="appbanner__success-icon">🎉</div>
-                <div>
-                  <p className="appbanner__success-title">You're in! We'll notify you at launch.</p>
-                  <p className="appbanner__success-sub">Get ready to vibe — Vivr is coming soon.</p>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center', marginBottom: 20 }}>
+            <motion.a
+              href="/pricing"
+              className="appbanner__btn"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              style={{ textDecoration: 'none' }}
+            >
+              <span>Explore Membership Plans</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </motion.a>
+            <motion.a
+              href="/contact"
+              className="appbanner__btn"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              style={{
+                textDecoration: 'none',
+                background: 'rgba(255,255,255,0.08)',
+                border: '1px solid rgba(255,255,255,0.18)',
+              }}
+            >
+              <span>Contact Support</span>
+            </motion.a>
+          </div>
 
           {/* Store badges */}
           <div className="appbanner__stores">

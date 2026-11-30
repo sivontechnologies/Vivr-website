@@ -143,16 +143,16 @@ export default function Navbar() {
           {/* Theme toggle */}
           <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
 
-          {/* Join Waitlist CTA */}
+          {/* Pricing CTA */}
           <div className="navbar__cta-wrapper">
             <motion.button
               className="navbar__cta"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               transition={{ type: 'spring', stiffness: 400, damping: 20 }}
-              onClick={(e) => handleAnchorClick(e, '#hero-cta')}
+              onClick={() => navigate('/pricing')}
             >
-              <span>Join Waitlist</span>
+              <span>View Plans</span>
             </motion.button>
           </div>
         </div>
@@ -234,9 +234,12 @@ export default function Navbar() {
 
             <button
               className="navbar__mobile-cta"
-              onClick={(e) => handleAnchorClick(e, '#hero-cta')}
+              onClick={() => {
+                setMobileOpen(false)
+                navigate('/pricing')
+              }}
             >
-              Join Waitlist
+              View Plans
             </button>
           </motion.div>
         )}

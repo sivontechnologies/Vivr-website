@@ -166,16 +166,16 @@ export default function HowItWorks() {
         >
           <div className="hiw__cta-text">
             <h3>Ready to experience real dating?</h3>
-            <p>Join thousands already on the waitlist.</p>
+            <p>Explore Vivr memberships and verified connections.</p>
           </div>
           <motion.a
-            href="#hero-cta"
+            href="/pricing"
             className="hiw__cta-btn"
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             id="hiw-cta-btn"
           >
-            Get Early Access →
+            View Plans →
           </motion.a>
         </motion.div>
       </div>

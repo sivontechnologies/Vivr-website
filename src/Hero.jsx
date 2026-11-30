@@ -247,54 +247,37 @@ export default function Hero() {
             Real people. 100% selfie-verified profiles. Seamless in-app HD video dates—before you ever meet in person.
           </motion.p>
 
-          {/* Input CTA */}
-          <motion.div variants={itemVariants} id="hero-cta">
-            <AnimatePresence mode="wait">
-              {!submitted ? (
-                <motion.form
-                  className={`hero__form ${inputFocused ? 'hero__form--focused' : ''}`}
-                  onSubmit={handleSubmit}
-                  key="form"
-                  exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.3 }}
-                >
-                  <input
-                    type="text"
-                    placeholder="Enter your email or phone"
-                    className="hero__input"
-                    value={inputValue}
-                    onChange={(e) => setInputValue(e.target.value)}
-                    onFocus={() => setInputFocused(true)}
-                    onBlur={() => setInputFocused(false)}
-                    id="waitlist-input"
-                    aria-label="Email or phone for waitlist"
-                  />
-                  <motion.button
-                    type="submit"
-                    className="hero__submit-btn"
-                    whileHover={{ scale: 1.03 }}
-                    whileTap={{ scale: 0.97 }}
-                    id="reserve-btn"
-                  >
-                    Reserve Your Spot
-                  </motion.button>
-                </motion.form>
-              ) : (
-                <motion.div
-                  className="hero__success"
-                  key="success"
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  <div className="hero__success-icon">✓</div>
-                  <div>
-                    <p className="hero__success-title">You're on the list! 🎉</p>
-                    <p className="hero__success-sub">We'll notify you the moment Vivr goes live.</p>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
+          {/* Primary CTAs */}
+          <motion.div
+            variants={itemVariants}
+            id="hero-cta"
+            style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center' }}
+          >
+            <motion.a
+              href="/pricing"
+              className="hero__submit-btn"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+            >
+              Explore Membership Plans
+            </motion.a>
+            <motion.a
+              href="/contact"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              style={{
+                padding: '13px 22px',
+                borderRadius: 999,
+                border: '1px solid rgba(255,255,255,0.18)',
+                color: 'inherit',
+                fontWeight: 600,
+                fontSize: 14.5,
+                textDecoration: 'none',
+              }}
+            >
+              Contact & Support
+            </motion.a>
           </motion.div>
 
           {/* Social proof */}
@@ -304,7 +287,7 @@ export default function Hero() {
                 <div key={i} className="hero__proof-avatar" style={{ background: `radial-gradient(circle, ${c}, ${c}88)`, marginLeft: i === 0 ? 0 : -10 }} />
               ))}
             </div>
-            <span>2,400+ people already on the waitlist</span>
+            <span>2,400+ verified members across India</span>
           </motion.div>
         </motion.div>
 
