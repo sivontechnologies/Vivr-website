@@ -105,9 +105,9 @@ export default function PricingSection() {
             <span className="gradient-text">zero fake profiles.</span>
           </h1>
           <p style={{ opacity: 0.78, fontSize: 16, lineHeight: 1.6 }}>
-            Selfie verification is always free on Vivr by Sivon Technologies. Start with a
-            3-day Club trial and upgrade anytime to Vivr Club (₹199/mo or ₹449/3-mo) or
-            Vivr VIP Club (₹699/mo).
+            Selfie verification is always free on Vivr by Sivon Technologies. Start free with
+            2 active chats and 2 daily blind calls, or upgrade anytime to Vivr Club (₹199/mo or
+            ₹449/3-mo) or Vivr VIP Club (₹699/mo).
           </p>
         </motion.div>
 
