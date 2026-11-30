@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import './HowItWorks.css'
 
 const steps = [
@@ -168,15 +169,13 @@ export default function HowItWorks() {
             <h3>Ready to experience real dating?</h3>
             <p>Explore Vivr memberships and verified connections.</p>
           </div>
-          <motion.a
-            href="/pricing"
+          <Link
+            to="/pricing"
             className="hiw__cta-btn"
-            whileHover={{ scale: 1.04 }}
-            whileTap={{ scale: 0.97 }}
             id="hiw-cta-btn"
           >
             View Plans →
-          </motion.a>
+          </Link>
         </motion.div>
       </div>
     </section>

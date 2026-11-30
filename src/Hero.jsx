@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import confetti from 'canvas-confetti'
 import girlImg from './assets/girl.jpg'
 import './Hero.css'
@@ -253,19 +254,15 @@ export default function Hero() {
             id="hero-cta"
             style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center' }}
           >
-            <motion.a
-              href="/pricing"
+            <Link
+              to="/pricing"
               className="hero__submit-btn"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
               style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
             >
               Explore Membership Plans
-            </motion.a>
-            <motion.a
-              href="/contact"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
+            </Link>
+            <Link
+              to="/contact"
               style={{
                 padding: '13px 22px',
                 borderRadius: 999,
@@ -277,7 +274,7 @@ export default function Hero() {
               }}
             >
               Contact & Support
-            </motion.a>
+            </Link>
           </motion.div>
 
           {/* Social proof */}

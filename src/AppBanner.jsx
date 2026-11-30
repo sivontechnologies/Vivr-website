@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import confetti from 'canvas-confetti'
 import './AppBanner.css'
 
@@ -78,23 +79,19 @@ export default function AppBanner() {
           transition={{ duration: 0.8, delay: 0.26, ease: [0.22, 1, 0.36, 1] }}
         >
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center', marginBottom: 20 }}>
-            <motion.a
-              href="/pricing"
+            <Link
+              to="/pricing"
               className="appbanner__btn"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
               style={{ textDecoration: 'none' }}
             >
               <span>Explore Membership Plans</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                 <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
-            </motion.a>
-            <motion.a
-              href="/contact"
+            </Link>
+            <Link
+              to="/contact"
               className="appbanner__btn"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
               style={{
                 textDecoration: 'none',
                 background: 'rgba(255,255,255,0.08)',
@@ -102,7 +99,7 @@ export default function AppBanner() {
               }}
             >
               <span>Contact Support</span>
-            </motion.a>
+            </Link>
           </div>
 
           {/* Store badges */}
